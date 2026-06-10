@@ -1,10 +1,15 @@
 <h1 id="header" align="center">## Hi there 👋</h1>
-<p align="justify">Hello, my name it's Bartek and I'm self taught programmer.</p>
-<p align="justify">My interest in programming began in 2023. I started with Python and with friends we started project named Lamprey. That was a hard project for me, begginer. </p>
-<p align="justify">Since February 2024 I’ve been dedicating all my free time to improving my programming skills and building personal projects.</p>
-<p align="justify">Although I haven’t pursued a formal degree, I actively study computer science theory because I believe it's the foundation of strong software development.</p>
+<p align="justify">Hello, my name it's Bartek</p>
+<p align="justify">My interest in programming began in 2023. At first, my goal was simple — build things and understand how software works. Over time I moved from simple scripts to web applications, backend development, data processing pipelines and cloud technologies. </p>
+<p align="justify">While working on increasingly complex projects, I discovered that what interested me the most was not only building systems, but understanding the data flowing through them. I became fascinated by identifying patterns, validating assumptions, finding inconsistencies and using data to support decision-making..</p>
+<p align="justify">Today I focus primarily on Data Analytics while leveraging the technical foundation I built through software engineering and data engineering projects.</p>
 
 <b>Check my new repository</b>
+https://github.com/PrzybyszB/PubChat
+
+<b>Best repositories</b>
+https://github.com/PrzybyszB/PubChat
+https://github.com/PrzybyszB/DataAnalystExercise/Task_1
 https://github.com/PrzybyszB/Scheduler
 <table>
   <tr>
@@ -23,15 +28,16 @@ https://github.com/PrzybyszB/Scheduler
 </table>
 
 
-<h1 align="center">PLANS TO SELF DEVELOP 💡</h1>
+<h1 align="center">Current Focus 💡</h1>
 <img src="https://github.com/PrzybyszB/PrzybyszB/blob/main/Me1.png" align="right" width="300" alt="Your Image Description">
-<li>Build a system for analyzing and reporting population diet using AI to synthesize knowledge from scientific literature </li>
-<li>Solve LeetCode and Hackerrank problems SQL & Python (on hold)</li>
-<li>Solve Data Engineer problems create by ChatGPT (on hold)</li>
-<li>Improve Scheduler in concept of Data Engineering (on hold)</li>
+<li>Data Analytics </li>
+<li>Product & Business Analytics</li>
+<li>Statistical Thinking</li>
+<li>Data Engineering Fundamentals</li>
 <p></p>
 
 <h3>What I have done ✔️(Personal Changelog)</h3>
+<li>Diploma project to analyze population diet. Named PubChat 03.2026 - (04.07.2026 defend thesis date)</li>
 <li>Studies Big Data - Analytics & Society on Collegium Da Vinci 11.2025 - today</li>
 <li>Epam systems, Self-Peaced Program - Data software Engineering 10.2025 - today</li>
 <li>Data Engineering problems + theory 06.2025 - 08.2025</li>
