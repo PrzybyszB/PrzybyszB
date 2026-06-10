@@ -37,7 +37,7 @@ https://github.com/PrzybyszB/PubChat
 <p></p>
 
 <h3>What I have done ✔️(Personal Changelog)</h3>
-<li>Diploma project to analyze population diet. Named PubChat 03.2026 - (04.07.2026 defend thesis date)</li>
+<li>Diploma project to analyze population diet. Named PubChat 03.2026 - (07.2026 defend thesis date)</li>
 <li>Studies Big Data - Analytics & Society on Collegium Da Vinci 11.2025 - today</li>
 <li>Epam systems, Self-Peaced Program - Data software Engineering 10.2025 - today</li>
 <li>Data Engineering problems + theory 06.2025 - 08.2025</li>
