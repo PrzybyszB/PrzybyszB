@@ -8,9 +8,9 @@
 https://github.com/PrzybyszB/PubChat
 
 <b>Best repositories</b>
-https://github.com/PrzybyszB/PubChat
-https://github.com/PrzybyszB/DataAnalystExercise/Task_1
-https://github.com/PrzybyszB/Scheduler
+* https://github.com/PrzybyszB/PubChat
+* https://github.com/PrzybyszB/DataAnalystExercise/Task_1
+* https://github.com/PrzybyszB/Scheduler
 <table>
   <tr>
     <td align="right">
