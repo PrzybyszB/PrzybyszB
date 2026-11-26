@@ -37,6 +37,7 @@ https://github.com/PrzybyszB/PubChat
 <p></p>
 
 <h3>What I have done ✔️(Personal Changelog)</h3>
+<li>I joined KDS to gain deeper insights into Data Analyst practices 09.2026 - Now</li>
 <li>Diploma project to analyze population diet. Named PubChat 03.2026 - 07.2026</li>
 <li>Studies Big Data - Analytics & Society on Collegium Da Vinci 11.2025 - 07.2026</li>
 <li>Epam systems, Self-Peaced Program - Data software Engineering 10.2025 - hold</li>
